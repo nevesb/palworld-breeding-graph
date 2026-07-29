@@ -1,0 +1,16 @@
+# Artefato regenerável com `node breeding.js --tree` (1,8 MB, nada lê ele)
+data/all-combinations.json
+
+# Estado local de ferramentas de agente
+.omc/
+.claude/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# SO / editor
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/

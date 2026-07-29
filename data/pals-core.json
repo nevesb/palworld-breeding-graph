@@ -1,0 +1,3339 @@
+{
+  "pals": [
+    {
+      "id": "yakushimaboss001",
+      "name": "Eye of Cthulhu",
+      "index": -1,
+      "combiRank": 3100,
+      "combiPriority": 310000
+    },
+    {
+      "id": "yakushimaboss001_small",
+      "name": "Demon Eye",
+      "index": -1,
+      "combiRank": 3100,
+      "combiPriority": 310000
+    },
+    {
+      "id": "yakushimamonster001",
+      "name": "Green Slime",
+      "index": -1,
+      "combiRank": 3100,
+      "combiPriority": 310000
+    },
+    {
+      "id": "yakushimamonster001_blue",
+      "name": "Blue Slime",
+      "index": -1,
+      "combiRank": 3100,
+      "combiPriority": 310000
+    },
+    {
+      "id": "yakushimamonster001_pink",
+      "name": "Illuminant Slime",
+      "index": -1,
+      "combiRank": 3100,
+      "combiPriority": 310000
+    },
+    {
+      "id": "yakushimamonster001_purple",
+      "name": "Purple Slime",
+      "index": -1,
+      "combiRank": 3100,
+      "combiPriority": 310000
+    },
+    {
+      "id": "yakushimamonster001_rainbow",
+      "name": "Rainbow Slime",
+      "index": -1,
+      "combiRank": 3100,
+      "combiPriority": 310000
+    },
+    {
+      "id": "yakushimamonster001_red",
+      "name": "Red Slime",
+      "index": -1,
+      "combiRank": 3100,
+      "combiPriority": 310000
+    },
+    {
+      "id": "yakushimamonster002",
+      "name": "Enchanted Sword",
+      "index": -1,
+      "combiRank": 3100,
+      "combiPriority": 310000
+    },
+    {
+      "id": "yakushimamonster003",
+      "name": "Cave Bat",
+      "index": -1,
+      "combiRank": 3100,
+      "combiPriority": 310000
+    },
+    {
+      "id": "yakushimamonster003_purple",
+      "name": "Illuminant Bat",
+      "index": -1,
+      "combiRank": 3100,
+      "combiPriority": 310000
+    },
+    {
+      "id": "sheepball",
+      "name": "Lamball",
+      "index": 1,
+      "combiRank": 3050,
+      "combiPriority": 305000
+    },
+    {
+      "id": "pinkcat",
+      "name": "Cattiva",
+      "index": 2,
+      "combiRank": 2760,
+      "combiPriority": 276000
+    },
+    {
+      "id": "chickenpal",
+      "name": "Chikipi",
+      "index": 3,
+      "combiRank": 3080,
+      "combiPriority": 308000
+    },
+    {
+      "id": "carbunclo",
+      "name": "Lifmunk",
+      "index": 4,
+      "combiRank": 3020,
+      "combiPriority": 302000
+    },
+    {
+      "id": "blueplatypus",
+      "name": "Fuack",
+      "index": 5,
+      "combiRank": 2980,
+      "combiPriority": 298000
+    },
+    {
+      "id": "blueplatypus_fire",
+      "name": "Fuack Ignis",
+      "index": 5,
+      "combiRank": 2300,
+      "combiPriority": 575
+    },
+    {
+      "id": "cutefox",
+      "name": "Vixy",
+      "index": 6,
+      "combiRank": 3060,
+      "combiPriority": 306000
+    },
+    {
+      "id": "flyingmanta",
+      "name": "Celaray",
+      "index": 7,
+      "combiRank": 2740,
+      "combiPriority": 274000
+    },
+    {
+      "id": "flyingmanta_thunder",
+      "name": "Celaray Lux",
+      "index": 7,
+      "combiRank": 2380,
+      "combiPriority": 574
+    },
+    {
+      "id": "woolfox",
+      "name": "Cremis",
+      "index": 8,
+      "combiRank": 2890,
+      "combiPriority": 289000
+    },
+    {
+      "id": "kendofrog",
+      "name": "Croajiro",
+      "index": 9,
+      "combiRank": 2600,
+      "combiPriority": 260000
+    },
+    {
+      "id": "kendofrog_dark",
+      "name": "Croajiro Noct",
+      "index": 9,
+      "combiRank": 1860,
+      "combiPriority": 186000
+    },
+    {
+      "id": "leafmomonga",
+      "name": "Herbil",
+      "index": 10,
+      "combiRank": 2630,
+      "combiPriority": 263000
+    },
+    {
+      "id": "ganesha",
+      "name": "Teafant",
+      "index": 11,
+      "combiRank": 3070,
+      "combiPriority": 307000
+    },
+    {
+      "id": "plantslime",
+      "name": "Gumoss",
+      "index": 12,
+      "combiRank": 2950,
+      "combiPriority": 295000
+    },
+    {
+      "id": "samuraidog",
+      "name": "Pupperai",
+      "index": 13,
+      "combiRank": 2930,
+      "combiPriority": 293000
+    },
+    {
+      "id": "cloverfairy",
+      "name": "Clovee",
+      "index": 14,
+      "combiRank": 2970,
+      "combiPriority": 297000
+    },
+    {
+      "id": "hedgehog",
+      "name": "Jolthog",
+      "index": 15,
+      "combiRank": 3030,
+      "combiPriority": 303000
+    },
+    {
+      "id": "hedgehog_ice",
+      "name": "Jolthog Cryst",
+      "index": 15,
+      "combiRank": 2850,
+      "combiPriority": 285000
+    },
+    {
+      "id": "negativekoala",
+      "name": "Depresso",
+      "index": 16,
+      "combiRank": 3000,
+      "combiPriority": 300000
+    },
+    {
+      "id": "penguin",
+      "name": "Pengullet",
+      "index": 17,
+      "combiRank": 2960,
+      "combiPriority": 296000
+    },
+    {
+      "id": "penguin_electric",
+      "name": "Pengullet Lux",
+      "index": 17,
+      "combiRank": 2490,
+      "combiPriority": 572
+    },
+    {
+      "id": "captainpenguin",
+      "name": "Penking",
+      "index": 18,
+      "combiRank": 2070,
+      "combiPriority": 207000
+    },
+    {
+      "id": "captainpenguin_black",
+      "name": "Penking Lux",
+      "index": 18,
+      "combiRank": 1850,
+      "combiPriority": 573
+    },
+    {
+      "id": "wizardowl",
+      "name": "Hoocrates",
+      "index": 19,
+      "combiRank": 2940,
+      "combiPriority": 294000
+    },
+    {
+      "id": "alpaca",
+      "name": "Melpaca",
+      "index": 20,
+      "combiRank": 2720,
+      "combiPriority": 272000
+    },
+    {
+      "id": "kingalpaca",
+      "name": "Kingpaca",
+      "index": 21,
+      "combiRank": 2220,
+      "combiPriority": 222000
+    },
+    {
+      "id": "kingalpaca_ice",
+      "name": "Kingpaca Cryst",
+      "index": 21,
+      "combiRank": 1530,
+      "combiPriority": 153000
+    },
+    {
+      "id": "dreamdemon",
+      "name": "Daedream",
+      "index": 22,
+      "combiRank": 2910,
+      "combiPriority": 291000
+    },
+    {
+      "id": "monkey",
+      "name": "Tanzee",
+      "index": 23,
+      "combiRank": 2900,
+      "combiPriority": 290000
+    },
+    {
+      "id": "monkey_fire",
+      "name": "Tanzee Ignis",
+      "index": 23,
+      "combiRank": 2830,
+      "combiPriority": 283000
+    },
+    {
+      "id": "nightfox",
+      "name": "Nox",
+      "index": 24,
+      "combiRank": 2920,
+      "combiPriority": 292000
+    },
+    {
+      "id": "lavagirl",
+      "name": "Flambelle",
+      "index": 25,
+      "combiRank": 2700,
+      "combiPriority": 270000
+    },
+    {
+      "id": "flamebambi",
+      "name": "Rooby",
+      "index": 26,
+      "combiRank": 2870,
+      "combiPriority": 287000
+    },
+    {
+      "id": "bastet",
+      "name": "Mau",
+      "index": 27,
+      "combiRank": 3040,
+      "combiPriority": 304000
+    },
+    {
+      "id": "bastet_ice",
+      "name": "Mau Cryst",
+      "index": 27,
+      "combiRank": 2750,
+      "combiPriority": 275000
+    },
+    {
+      "id": "boar",
+      "name": "Rushoar",
+      "index": 28,
+      "combiRank": 2880,
+      "combiPriority": 288000
+    },
+    {
+      "id": "kitsunebi",
+      "name": "Foxparks",
+      "index": 29,
+      "combiRank": 2990,
+      "combiPriority": 299000
+    },
+    {
+      "id": "kitsunebi_ice",
+      "name": "Foxparks Cryst",
+      "index": 29,
+      "combiRank": 2500,
+      "combiPriority": 250000
+    },
+    {
+      "id": "negativeoctopus",
+      "name": "Killamari",
+      "index": 30,
+      "combiRank": 2770,
+      "combiPriority": 277000
+    },
+    {
+      "id": "negativeoctopus_neutral",
+      "name": "Killamari Primo",
+      "index": 30,
+      "combiRank": 2540,
+      "combiPriority": 571
+    },
+    {
+      "id": "cutemole",
+      "name": "Fuddler",
+      "index": 31,
+      "combiRank": 2790,
+      "combiPriority": 279000
+    },
+    {
+      "id": "deer",
+      "name": "Eikthyrdeer",
+      "index": 32,
+      "combiRank": 2710,
+      "combiPriority": 271000
+    },
+    {
+      "id": "deer_ground",
+      "name": "Eikthyrdeer Terra",
+      "index": 32,
+      "combiRank": 2580,
+      "combiPriority": 258000
+    },
+    {
+      "id": "garm",
+      "name": "Direhowl",
+      "index": 33,
+      "combiRank": 2680,
+      "combiPriority": 268000
+    },
+    {
+      "id": "berrygoat",
+      "name": "Caprity",
+      "index": 34,
+      "combiRank": 2610,
+      "combiPriority": 261000
+    },
+    {
+      "id": "berrygoat_dark",
+      "name": "Caprity Noct",
+      "index": 34,
+      "combiRank": 1940,
+      "combiPriority": 194000
+    },
+    {
+      "id": "mopbaby",
+      "name": "Swee",
+      "index": 35,
+      "combiRank": 2840,
+      "combiPriority": 284000
+    },
+    {
+      "id": "mopking",
+      "name": "Sweepa",
+      "index": 36,
+      "combiRank": 2150,
+      "combiPriority": 215000
+    },
+    {
+      "id": "tentacleturtle",
+      "name": "Turtacle",
+      "index": 37,
+      "combiRank": 2410,
+      "combiPriority": 241000
+    },
+    {
+      "id": "tentacleturtle_ground",
+      "name": "Turtacle Terra",
+      "index": 37,
+      "combiRank": 1330,
+      "combiPriority": 577
+    },
+    {
+      "id": "windchimes",
+      "name": "Hangyu",
+      "index": 38,
+      "combiRank": 2780,
+      "combiPriority": 278000
+    },
+    {
+      "id": "windchimes_ice",
+      "name": "Hangyu Cryst",
+      "index": 38,
+      "combiRank": 2510,
+      "combiPriority": 251000
+    },
+    {
+      "id": "sweetssheep",
+      "name": "Woolipop",
+      "index": 39,
+      "combiRank": 2820,
+      "combiPriority": 282000
+    },
+    {
+      "id": "sweetssheep_ground",
+      "name": "Woolipop Terra",
+      "index": 39,
+      "combiRank": 2030,
+      "combiPriority": 203000
+    },
+    {
+      "id": "cowpal",
+      "name": "Mozzarina",
+      "index": 40,
+      "combiRank": 2800,
+      "combiPriority": 280000
+    },
+    {
+      "id": "bluedragon",
+      "name": "Azurobe",
+      "index": 41,
+      "combiRank": 1830,
+      "combiPriority": 183000
+    },
+    {
+      "id": "bluedragon_ice",
+      "name": "Azurobe Cryst",
+      "index": 41,
+      "combiRank": 1220,
+      "combiPriority": 578
+    },
+    {
+      "id": "eleccat",
+      "name": "Sparkit",
+      "index": 42,
+      "combiRank": 3010,
+      "combiPriority": 301000
+    },
+    {
+      "id": "kelpie",
+      "name": "Kelpsea",
+      "index": 43,
+      "combiRank": 2810,
+      "combiPriority": 281000
+    },
+    {
+      "id": "kelpie_fire",
+      "name": "Kelpsea Ignis",
+      "index": 43,
+      "combiRank": 2470,
+      "combiPriority": 247000
+    },
+    {
+      "id": "pinkrabbit",
+      "name": "Ribbuny",
+      "index": 44,
+      "combiRank": 2860,
+      "combiPriority": 286000
+    },
+    {
+      "id": "pinkrabbit_grass",
+      "name": "Ribbuny Botan",
+      "index": 44,
+      "combiRank": 2460,
+      "combiPriority": 246000
+    },
+    {
+      "id": "jellyfishfairy",
+      "name": "Jelliette",
+      "index": 45,
+      "combiRank": 2650,
+      "combiPriority": 265000
+    },
+    {
+      "id": "jellyfishghost",
+      "name": "Jellroy",
+      "index": 46,
+      "combiRank": 2590,
+      "combiPriority": 259000
+    },
+    {
+      "id": "clionetwins",
+      "name": "Amione",
+      "index": 47,
+      "combiRank": 2520,
+      "combiPriority": 252000
+    },
+    {
+      "id": "octopusgirl",
+      "name": "Gloopie",
+      "index": 48,
+      "combiRank": 2530,
+      "combiPriority": 253000
+    },
+    {
+      "id": "octopusgirl_neutral",
+      "name": "Gloopie Primo",
+      "index": 48,
+      "combiRank": 1630,
+      "combiPriority": 163000
+    },
+    {
+      "id": "eagle",
+      "name": "Galeclaw",
+      "index": 49,
+      "combiRank": 2570,
+      "combiPriority": 257000
+    },
+    {
+      "id": "ghostblackcat",
+      "name": "Wispaw",
+      "index": 50,
+      "combiRank": 2250,
+      "combiPriority": 225000
+    },
+    {
+      "id": "hawkbird",
+      "name": "Nitewing",
+      "index": 51,
+      "combiRank": 2560,
+      "combiPriority": 256000
+    },
+    {
+      "id": "catbat",
+      "name": "Tombat",
+      "index": 52,
+      "combiRank": 2340,
+      "combiPriority": 234000
+    },
+    {
+      "id": "colorfulbird",
+      "name": "Tocotoco",
+      "index": 53,
+      "combiRank": 2730,
+      "combiPriority": 273000
+    },
+    {
+      "id": "kirin",
+      "name": "Univolt",
+      "index": 54,
+      "combiRank": 2270,
+      "combiPriority": 227000
+    },
+    {
+      "id": "kirin_ice",
+      "name": "Univolt Cryst",
+      "index": 54,
+      "combiRank": 540,
+      "combiPriority": 54000
+    },
+    {
+      "id": "sharkkid",
+      "name": "Gobfin",
+      "index": 55,
+      "combiRank": 2550,
+      "combiPriority": 255000
+    },
+    {
+      "id": "sharkkid_fire",
+      "name": "Gobfin Ignis",
+      "index": 55,
+      "combiRank": 2430,
+      "combiPriority": 243000
+    },
+    {
+      "id": "werewolf",
+      "name": "Loupmoon",
+      "index": 56,
+      "combiRank": 2110,
+      "combiPriority": 211000
+    },
+    {
+      "id": "werewolf_ice",
+      "name": "Loupmoon Cryst",
+      "index": 56,
+      "combiRank": 1290,
+      "combiPriority": 129000
+    },
+    {
+      "id": "darkcrow",
+      "name": "Cawgnito",
+      "index": 57,
+      "combiRank": 2370,
+      "combiPriority": 237000
+    },
+    {
+      "id": "flamebuffalo",
+      "name": "Arsox",
+      "index": 58,
+      "combiRank": 2320,
+      "combiPriority": 232000
+    },
+    {
+      "id": "fluffybird",
+      "name": "Muffly",
+      "index": 59,
+      "combiRank": 2480,
+      "combiPriority": 248000
+    },
+    {
+      "id": "littlebriarrose",
+      "name": "Bristla",
+      "index": 60,
+      "combiRank": 2690,
+      "combiPriority": 269000
+    },
+    {
+      "id": "cutebutterfly",
+      "name": "Cinnamoth",
+      "index": 61,
+      "combiRank": 2620,
+      "combiPriority": 262000
+    },
+    {
+      "id": "elecpomeranian",
+      "name": "Puffolt",
+      "index": 62,
+      "combiRank": 2360,
+      "combiPriority": 236000
+    },
+    {
+      "id": "fairydragon",
+      "name": "Elphidran",
+      "index": 63,
+      "combiRank": 2280,
+      "combiPriority": 228000
+    },
+    {
+      "id": "fairydragon_water",
+      "name": "Elphidran Aqua",
+      "index": 63,
+      "combiRank": 1640,
+      "combiPriority": 164000
+    },
+    {
+      "id": "birddragon",
+      "name": "Vanwyrm",
+      "index": 64,
+      "combiRank": 1650,
+      "combiPriority": 165000
+    },
+    {
+      "id": "birddragon_ice",
+      "name": "Vanwyrm Cryst",
+      "index": 64,
+      "combiRank": 1430,
+      "combiPriority": 143000
+    },
+    {
+      "id": "catvampire",
+      "name": "Felbat",
+      "index": 65,
+      "combiRank": 1570,
+      "combiPriority": 157000
+    },
+    {
+      "id": "violetfairy",
+      "name": "Vaelet",
+      "index": 66,
+      "combiRank": 1480,
+      "combiPriority": 148000
+    },
+    {
+      "id": "soldierbee",
+      "name": "Beegarde",
+      "index": 67,
+      "combiRank": 2350,
+      "combiPriority": 235000
+    },
+    {
+      "id": "queenbee",
+      "name": "Elizabee",
+      "index": 68,
+      "combiRank": 1790,
+      "combiPriority": 179000
+    },
+    {
+      "id": "pinklizard",
+      "name": "Lovander",
+      "index": 69,
+      "combiRank": 2090,
+      "combiPriority": 209000
+    },
+    {
+      "id": "naughtycat",
+      "name": "Grintale",
+      "index": 70,
+      "combiRank": 2120,
+      "combiPriority": 212000
+    },
+    {
+      "id": "purplespider",
+      "name": "Tarantriss",
+      "index": 71,
+      "combiRank": 1730,
+      "combiPriority": 173000
+    },
+    {
+      "id": "iceseal",
+      "name": "Polapup",
+      "index": 72,
+      "combiRank": 1660,
+      "combiPriority": 166000
+    },
+    {
+      "id": "iceseal_ground",
+      "name": "Polapup Terra",
+      "index": 72,
+      "combiRank": 1100,
+      "combiPriority": 110000
+    },
+    {
+      "id": "lizardman",
+      "name": "Leezpunk",
+      "index": 73,
+      "combiRank": 2670,
+      "combiPriority": 267000
+    },
+    {
+      "id": "lizardman_fire",
+      "name": "Leezpunk Ignis",
+      "index": 73,
+      "combiRank": 2640,
+      "combiPriority": 264000
+    },
+    {
+      "id": "gorilla",
+      "name": "Gorirat",
+      "index": 74,
+      "combiRank": 2140,
+      "combiPriority": 214000
+    },
+    {
+      "id": "gorilla_ground",
+      "name": "Gorirat Terra",
+      "index": 74,
+      "combiRank": 1880,
+      "combiPriority": 188000
+    },
+    {
+      "id": "serpent",
+      "name": "Surfent",
+      "index": 75,
+      "combiRank": 2440,
+      "combiPriority": 244000
+    },
+    {
+      "id": "serpent_ground",
+      "name": "Surfent Terra",
+      "index": 75,
+      "combiRank": 1840,
+      "combiPriority": 184000
+    },
+    {
+      "id": "robinhood",
+      "name": "Robinquill",
+      "index": 76,
+      "combiRank": 2260,
+      "combiPriority": 226000
+    },
+    {
+      "id": "robinhood_ground",
+      "name": "Robinquill Terra",
+      "index": 76,
+      "combiRank": 2050,
+      "combiPriority": 205000
+    },
+    {
+      "id": "flowerrabbit",
+      "name": "Flopie",
+      "index": 77,
+      "combiRank": 2660,
+      "combiPriority": 266000
+    },
+    {
+      "id": "foxmage",
+      "name": "Wixen",
+      "index": 78,
+      "combiRank": 2080,
+      "combiPriority": 208000
+    },
+    {
+      "id": "foxmage_dark",
+      "name": "Wixen Noct",
+      "index": 78,
+      "combiRank": 1490,
+      "combiPriority": 149000
+    },
+    {
+      "id": "catmage",
+      "name": "Katress",
+      "index": 79,
+      "combiRank": 2040,
+      "combiPriority": 204000
+    },
+    {
+      "id": "catmage_fire",
+      "name": "Katress Ignis",
+      "index": 79,
+      "combiRank": 1800,
+      "combiPriority": 180000
+    },
+    {
+      "id": "hadesbird",
+      "name": "Helzephyr",
+      "index": 80,
+      "combiRank": 1130,
+      "combiPriority": 113000
+    },
+    {
+      "id": "hadesbird_electric",
+      "name": "Helzephyr Lux",
+      "index": 80,
+      "combiRank": 960,
+      "combiPriority": 96000
+    },
+    {
+      "id": "grassminotaur",
+      "name": "Elgrove",
+      "index": 81,
+      "combiRank": 2020,
+      "combiPriority": 202000
+    },
+    {
+      "id": "grassminotaur_ice",
+      "name": "Elgrove Cryst",
+      "index": 81,
+      "combiRank": 440,
+      "combiPriority": 44000
+    },
+    {
+      "id": "mutant",
+      "name": "Lunaris",
+      "index": 82,
+      "combiRank": 2010,
+      "combiPriority": 201000
+    },
+    {
+      "id": "fengyundeeper",
+      "name": "Fenglope",
+      "index": 83,
+      "combiRank": 1960,
+      "combiPriority": 196000
+    },
+    {
+      "id": "fengyundeeper_electric",
+      "name": "Fenglope Lux",
+      "index": 83,
+      "combiRank": 900,
+      "combiPriority": 90000
+    },
+    {
+      "id": "flowerdinosaur",
+      "name": "Dinossom",
+      "index": 84,
+      "combiRank": 2100,
+      "combiPriority": 210000
+    },
+    {
+      "id": "flowerdinosaur_electric",
+      "name": "Dinossom Lux",
+      "index": 84,
+      "combiRank": 1890,
+      "combiPriority": 189000
+    },
+    {
+      "id": "ronin",
+      "name": "Bushi",
+      "index": 85,
+      "combiRank": 1560,
+      "combiPriority": 156000
+    },
+    {
+      "id": "ronin_dark",
+      "name": "Bushi Noct",
+      "index": 85,
+      "combiRank": 840,
+      "combiPriority": 84000
+    },
+    {
+      "id": "icecrocodile",
+      "name": "Munchill",
+      "index": 86,
+      "combiRank": 2130,
+      "combiPriority": 213000
+    },
+    {
+      "id": "grassmammoth",
+      "name": "Mammorest",
+      "index": 87,
+      "combiRank": 1340,
+      "combiPriority": 134000
+    },
+    {
+      "id": "grassmammoth_ice",
+      "name": "Mammorest Cryst",
+      "index": 87,
+      "combiRank": 1070,
+      "combiPriority": 107000
+    },
+    {
+      "id": "stuffedshark",
+      "name": "Finsider",
+      "index": 88,
+      "combiRank": 2450,
+      "combiPriority": 245000
+    },
+    {
+      "id": "stuffedshark_fire",
+      "name": "Finsider Ignis",
+      "index": 88,
+      "combiRank": 2240,
+      "combiPriority": 581
+    },
+    {
+      "id": "flowerdoll",
+      "name": "Petallia",
+      "index": 89,
+      "combiRank": 1720,
+      "combiPriority": 172000
+    },
+    {
+      "id": "flowerdoll_fire",
+      "name": "Petallia Ignis",
+      "index": 89,
+      "combiRank": 820,
+      "combiPriority": 82000
+    },
+    {
+      "id": "pandagirl",
+      "name": "Leafan",
+      "index": 90,
+      "combiRank": 1410,
+      "combiPriority": 141000
+    },
+    {
+      "id": "baphomet",
+      "name": "Incineram",
+      "index": 91,
+      "combiRank": 1470,
+      "combiPriority": 147000
+    },
+    {
+      "id": "baphomet_dark",
+      "name": "Incineram Noct",
+      "index": 91,
+      "combiRank": 1310,
+      "combiPriority": 131000
+    },
+    {
+      "id": "raijindaughter",
+      "name": "Dazzi",
+      "index": 92,
+      "combiRank": 2400,
+      "combiPriority": 240000
+    },
+    {
+      "id": "raijindaughter_water",
+      "name": "Dazzi Noct",
+      "index": 92,
+      "combiRank": 1910,
+      "combiPriority": 191000
+    },
+    {
+      "id": "firekirin",
+      "name": "Pyrin",
+      "index": 93,
+      "combiRank": 1980,
+      "combiPriority": 198000
+    },
+    {
+      "id": "firekirin_dark",
+      "name": "Pyrin Noct",
+      "index": 93,
+      "combiRank": 1870,
+      "combiPriority": 187000
+    },
+    {
+      "id": "lazydragon",
+      "name": "Relaxaurus",
+      "index": 94,
+      "combiRank": 1090,
+      "combiPriority": 109000
+    },
+    {
+      "id": "lazydragon_electric",
+      "name": "Relaxaurus Lux",
+      "index": 94,
+      "combiRank": 770,
+      "combiPriority": 77000
+    },
+    {
+      "id": "icefox",
+      "name": "Foxcicle",
+      "index": 95,
+      "combiRank": 1970,
+      "combiPriority": 197000
+    },
+    {
+      "id": "thunderbird",
+      "name": "Beakon",
+      "index": 96,
+      "combiRank": 1690,
+      "combiPriority": 169000
+    },
+    {
+      "id": "thunderbird_ice",
+      "name": "Beakon Cryst",
+      "index": 96,
+      "combiRank": 580,
+      "combiPriority": 58000
+    },
+    {
+      "id": "ghostanglerfish",
+      "name": "Ghangler",
+      "index": 97,
+      "combiRank": 880,
+      "combiPriority": 88000
+    },
+    {
+      "id": "ghostanglerfish_fire",
+      "name": "Ghangler Ignis",
+      "index": 97,
+      "combiRank": 720,
+      "combiPriority": 72000
+    },
+    {
+      "id": "thunderdog",
+      "name": "Rayhound",
+      "index": 98,
+      "combiRank": 1920,
+      "combiPriority": 192000
+    },
+    {
+      "id": "thunderdog_ice",
+      "name": "Rayhound Cryst",
+      "index": 98,
+      "combiRank": 1600,
+      "combiPriority": 160000
+    },
+    {
+      "id": "darkscorpion",
+      "name": "Menasting",
+      "index": 99,
+      "combiRank": 1120,
+      "combiPriority": 112000
+    },
+    {
+      "id": "darkscorpion_ground",
+      "name": "Menasting Terra",
+      "index": 99,
+      "combiRank": 640,
+      "combiPriority": 64000
+    },
+    {
+      "id": "cactusdoll",
+      "name": "Needoll",
+      "index": 100,
+      "combiRank": 2420,
+      "combiPriority": 242000
+    },
+    {
+      "id": "cactusdoll_dark",
+      "name": "Needoll Noct",
+      "index": 100,
+      "combiRank": 1580,
+      "combiPriority": 158000
+    },
+    {
+      "id": "icedeer",
+      "name": "Reindrix",
+      "index": 101,
+      "combiRank": 1930,
+      "combiPriority": 193000
+    },
+    {
+      "id": "grasspanda",
+      "name": "Mossanda",
+      "index": 102,
+      "combiRank": 2060,
+      "combiPriority": 206000
+    },
+    {
+      "id": "grasspanda_electric",
+      "name": "Mossanda Lux",
+      "index": 102,
+      "combiRank": 1440,
+      "combiPriority": 144000
+    },
+    {
+      "id": "weaseldragon",
+      "name": "Chillet",
+      "index": 103,
+      "combiRank": 2330,
+      "combiPriority": 233000
+    },
+    {
+      "id": "weaseldragon_fire",
+      "name": "Chillet Ignis",
+      "index": 103,
+      "combiRank": 1950,
+      "combiPriority": 195000
+    },
+    {
+      "id": "redarmorbird",
+      "name": "Ragnahawk",
+      "index": 104,
+      "combiRank": 1050,
+      "combiPriority": 105000
+    },
+    {
+      "id": "volcanodragon",
+      "name": "Moldron",
+      "index": 105,
+      "combiRank": 750,
+      "combiPriority": 75000
+    },
+    {
+      "id": "volcanodragon_ice",
+      "name": "Moldron Cryst",
+      "index": 105,
+      "combiRank": 380,
+      "combiPriority": 38000
+    },
+    {
+      "id": "tropicalostrich",
+      "name": "Palumba",
+      "index": 106,
+      "combiRank": 1240,
+      "combiPriority": 124000
+    },
+    {
+      "id": "drillgame",
+      "name": "Digtoise",
+      "index": 107,
+      "combiRank": 1550,
+      "combiPriority": 155000
+    },
+    {
+      "id": "sakurasaurus",
+      "name": "Broncherry",
+      "index": 108,
+      "combiRank": 1380,
+      "combiPriority": 138000
+    },
+    {
+      "id": "sakurasaurus_water",
+      "name": "Broncherry Aqua",
+      "index": 108,
+      "combiRank": 1080,
+      "combiPriority": 108000
+    },
+    {
+      "id": "lazycatfish",
+      "name": "Dumud",
+      "index": 109,
+      "combiRank": 2290,
+      "combiPriority": 229000
+    },
+    {
+      "id": "lazycatfish_gold",
+      "name": "Dumud Gild",
+      "index": 109,
+      "combiRank": 1620,
+      "combiPriority": 576
+    },
+    {
+      "id": "plesiosaur",
+      "name": "Braloha",
+      "index": 110,
+      "combiRank": 1030,
+      "combiPriority": 103000
+    },
+    {
+      "id": "amaterasuwolf",
+      "name": "Kitsun",
+      "index": 111,
+      "combiRank": 1670,
+      "combiPriority": 167000
+    },
+    {
+      "id": "amaterasuwolf_dark",
+      "name": "Kitsun Noct",
+      "index": 111,
+      "combiRank": 800,
+      "combiPriority": 80000
+    },
+    {
+      "id": "manticore",
+      "name": "Blazehowl",
+      "index": 112,
+      "combiRank": 1360,
+      "combiPriority": 136000
+    },
+    {
+      "id": "manticore_dark",
+      "name": "Blazehowl Noct",
+      "index": 112,
+      "combiRank": 1270,
+      "combiPriority": 127000
+    },
+    {
+      "id": "herculesbeetle",
+      "name": "Warsect",
+      "index": 113,
+      "combiRank": 1280,
+      "combiPriority": 128000
+    },
+    {
+      "id": "herculesbeetle_ground",
+      "name": "Warsect Terra",
+      "index": 113,
+      "combiRank": 630,
+      "combiPriority": 63000
+    },
+    {
+      "id": "snowpeafowl",
+      "name": "Frostplume",
+      "index": 114,
+      "combiRank": 860,
+      "combiPriority": 86000
+    },
+    {
+      "id": "darkflamefox",
+      "name": "Majex",
+      "index": 115,
+      "combiRank": 1010,
+      "combiPriority": 101000
+    },
+    {
+      "id": "whitemoth",
+      "name": "Sibelyx",
+      "index": 116,
+      "combiRank": 1810,
+      "combiPriority": 181000
+    },
+    {
+      "id": "whitemoth_neutral",
+      "name": "Sibelyx Primo",
+      "index": 116,
+      "combiRank": 650,
+      "combiPriority": 65000
+    },
+    {
+      "id": "ghostbeast",
+      "name": "Maraith",
+      "index": 117,
+      "combiRank": 1710,
+      "combiPriority": 171000
+    },
+    {
+      "id": "mushroomdragon",
+      "name": "Shroomer",
+      "index": 118,
+      "combiRank": 1520,
+      "combiPriority": 152000
+    },
+    {
+      "id": "mushroomdragon_dark",
+      "name": "Shroomer Noct",
+      "index": 118,
+      "combiRank": 1450,
+      "combiPriority": 145000
+    },
+    {
+      "id": "icewitch",
+      "name": "Icelyn",
+      "index": 119,
+      "combiRank": 1260,
+      "combiPriority": 126000
+    },
+    {
+      "id": "mummypal",
+      "name": "Gildra",
+      "index": 120,
+      "combiRank": 1170,
+      "combiPriority": 117000
+    },
+    {
+      "id": "umihebi",
+      "name": "Jormuntide",
+      "index": 121,
+      "combiRank": 590,
+      "combiPriority": 59000
+    },
+    {
+      "id": "umihebi_fire",
+      "name": "Jormuntide Ignis",
+      "index": 121,
+      "combiRank": 170,
+      "combiPriority": 17000
+    },
+    {
+      "id": "suzaku",
+      "name": "Suzaku",
+      "index": 122,
+      "combiRank": 1200,
+      "combiPriority": 120000
+    },
+    {
+      "id": "suzaku_water",
+      "name": "Suzaku Aqua",
+      "index": 122,
+      "combiRank": 740,
+      "combiPriority": 74000
+    },
+    {
+      "id": "featherostrich",
+      "name": "Dazemu",
+      "index": 123,
+      "combiRank": 2210,
+      "combiPriority": 221000
+    },
+    {
+      "id": "skydragon",
+      "name": "Quivern",
+      "index": 124,
+      "combiRank": 1210,
+      "combiPriority": 121000
+    },
+    {
+      "id": "skydragon_grass",
+      "name": "Quivern Botan",
+      "index": 124,
+      "combiRank": 1300,
+      "combiPriority": 130000
+    },
+    {
+      "id": "leafprincess",
+      "name": "Lullu",
+      "index": 125,
+      "combiRank": 1990,
+      "combiPriority": 199000
+    },
+    {
+      "id": "smallarmadillo",
+      "name": "Kikit",
+      "index": 126,
+      "combiRank": 2310,
+      "combiPriority": 231000
+    },
+    {
+      "id": "guardiandog",
+      "name": "Yakumo",
+      "index": 127,
+      "combiRank": 2230,
+      "combiPriority": 223000
+    },
+    {
+      "id": "swordcutlassfish",
+      "name": "Skutlass",
+      "index": 128,
+      "combiRank": 1420,
+      "combiPriority": 142000
+    },
+    {
+      "id": "swordcutlassfish_fire",
+      "name": "Skutlass Ignis",
+      "index": 128,
+      "combiRank": 1590,
+      "combiPriority": 159000
+    },
+    {
+      "id": "volcanicmonster",
+      "name": "Reptyro",
+      "index": 129,
+      "combiRank": 1060,
+      "combiPriority": 106000
+    },
+    {
+      "id": "volcanicmonster_ice",
+      "name": "Reptyro Cryst",
+      "index": 129,
+      "combiRank": 600,
+      "combiPriority": 60000
+    },
+    {
+      "id": "nightbluehorse",
+      "name": "Starryon",
+      "index": 130,
+      "combiRank": 1150,
+      "combiPriority": 115000
+    },
+    {
+      "id": "nightbluehorse_neutral",
+      "name": "Starryon Primo",
+      "index": 130,
+      "combiRank": 430,
+      "combiPriority": 43000
+    },
+    {
+      "id": "rockbeast",
+      "name": "Pierdon",
+      "index": 131,
+      "combiRank": 1110,
+      "combiPriority": 111000
+    },
+    {
+      "id": "rockbeast_ice",
+      "name": "Pierdon Cryst",
+      "index": 131,
+      "combiRank": 460,
+      "combiPriority": 46000
+    },
+    {
+      "id": "whitetiger",
+      "name": "Cryolinx",
+      "index": 132,
+      "combiRank": 1040,
+      "combiPriority": 104000
+    },
+    {
+      "id": "whitetiger_ground",
+      "name": "Cryolinx Terra",
+      "index": 132,
+      "combiRank": 470,
+      "combiPriority": 47000
+    },
+    {
+      "id": "smallyeti",
+      "name": "Snugloo",
+      "index": 133,
+      "combiRank": 2390,
+      "combiPriority": 239000
+    },
+    {
+      "id": "yeti",
+      "name": "Wumpo",
+      "index": 134,
+      "combiRank": 830,
+      "combiPriority": 83000
+    },
+    {
+      "id": "yeti_grass",
+      "name": "Wumpo Botan",
+      "index": 134,
+      "combiRank": 610,
+      "combiPriority": 61000
+    },
+    {
+      "id": "candleghost",
+      "name": "Sootseer",
+      "index": 135,
+      "combiRank": 980,
+      "combiPriority": 98000
+    },
+    {
+      "id": "venusflytrap",
+      "name": "Carnibora",
+      "index": 136,
+      "combiRank": 1700,
+      "combiPriority": 170000
+    },
+    {
+      "id": "kingbahamut",
+      "name": "Blazamut",
+      "index": 137,
+      "combiRank": 410,
+      "combiPriority": 41000
+    },
+    {
+      "id": "kingbahamut_dragon",
+      "name": "Blazamut Ryu",
+      "index": 137,
+      "combiRank": 100,
+      "combiPriority": 10000
+    },
+    {
+      "id": "grassgolem",
+      "name": "Dualith",
+      "index": 138,
+      "combiRank": 510,
+      "combiPriority": 51000
+    },
+    {
+      "id": "grassgolem_dark",
+      "name": "Dualith Noct",
+      "index": 138,
+      "combiRank": 250,
+      "combiPriority": 25000
+    },
+    {
+      "id": "anubis",
+      "name": "Anubis",
+      "index": 139,
+      "combiRank": 480,
+      "combiPriority": 48000
+    },
+    {
+      "id": "sekhmet",
+      "name": "Sekhmet",
+      "index": 140,
+      "combiRank": 870,
+      "combiPriority": 87000
+    },
+    {
+      "id": "scorpionman",
+      "name": "Prixter",
+      "index": 141,
+      "combiRank": 1510,
+      "combiPriority": 151000
+    },
+    {
+      "id": "scorpionman_electric",
+      "name": "Prixter Lux",
+      "index": 141,
+      "combiRank": 850,
+      "combiPriority": 85000
+    },
+    {
+      "id": "cubeturtle",
+      "name": "Tetroise ",
+      "index": 142,
+      "combiRank": 790,
+      "combiPriority": 79000
+    },
+    {
+      "id": "cubeturtle_neutral",
+      "name": "Tetroise Primo",
+      "index": 142,
+      "combiRank": 200,
+      "combiPriority": 20000
+    },
+    {
+      "id": "badcatgirl",
+      "name": "Nyafia",
+      "index": 143,
+      "combiRank": 1250,
+      "combiPriority": 125000
+    },
+    {
+      "id": "mimicdog",
+      "name": "Mimog",
+      "index": 144,
+      "combiRank": 1740,
+      "combiPriority": 174000
+    },
+    {
+      "id": "darkalien",
+      "name": "Xenovader",
+      "index": 145,
+      "combiRank": 1820,
+      "combiPriority": 182000
+    },
+    {
+      "id": "whitealiendragon",
+      "name": "Xenogard",
+      "index": 146,
+      "combiRank": 990,
+      "combiPriority": 99000
+    },
+    {
+      "id": "blueberryfairy",
+      "name": "Prunelia",
+      "index": 147,
+      "combiRank": 1390,
+      "combiPriority": 139000
+    },
+    {
+      "id": "ghostrabbit",
+      "name": "Nitemary",
+      "index": 148,
+      "combiRank": 1230,
+      "combiPriority": 123000
+    },
+    {
+      "id": "ghostrabbit_grass",
+      "name": "Nitemary Botan",
+      "index": 148,
+      "combiRank": 1320,
+      "combiPriority": 132000
+    },
+    {
+      "id": "blackpuppy",
+      "name": "Smokie",
+      "index": 149,
+      "combiRank": 1760,
+      "combiPriority": 176000
+    },
+    {
+      "id": "blackpuppy_ice",
+      "name": "Smokie Cryst",
+      "index": 149,
+      "combiRank": 1610,
+      "combiPriority": 161000
+    },
+    {
+      "id": "mysterymask",
+      "name": "Omascul",
+      "index": 150,
+      "combiRank": 1140,
+      "combiPriority": 114000
+    },
+    {
+      "id": "icenarwhal",
+      "name": "Whalaska",
+      "index": 151,
+      "combiRank": 710,
+      "combiPriority": 71000
+    },
+    {
+      "id": "icenarwhal_fire",
+      "name": "Whalaska Ignis",
+      "index": 151,
+      "combiRank": 370,
+      "combiPriority": 37000
+    },
+    {
+      "id": "grassrabbitman",
+      "name": "Verdash",
+      "index": 152,
+      "combiRank": 1160,
+      "combiPriority": 116000
+    },
+    {
+      "id": "grimgirl",
+      "name": "Splatterina",
+      "index": 153,
+      "combiRank": 780,
+      "combiPriority": 78000
+    },
+    {
+      "id": "goldenhorse",
+      "name": "Gildane",
+      "index": 154,
+      "combiRank": 730,
+      "combiPriority": 73000
+    },
+    {
+      "id": "sifudog",
+      "name": "Dogen",
+      "index": 155,
+      "combiRank": 1460,
+      "combiPriority": 146000
+    },
+    {
+      "id": "sumodog",
+      "name": "Bulldosu",
+      "index": 156,
+      "combiRank": 1190,
+      "combiPriority": 119000
+    },
+    {
+      "id": "whitedeer",
+      "name": "Celesdir",
+      "index": 157,
+      "combiRank": 570,
+      "combiPriority": 57000
+    },
+    {
+      "id": "whitedeer_dark",
+      "name": "Celesdir Noct",
+      "index": 157,
+      "combiRank": 270,
+      "combiPriority": 27000
+    },
+    {
+      "id": "blackmetaldragon",
+      "name": "Astegon",
+      "index": 158,
+      "combiRank": 490,
+      "combiPriority": 49000
+    },
+    {
+      "id": "winggolem",
+      "name": "Knocklem",
+      "index": 159,
+      "combiRank": 260,
+      "combiPriority": 26000
+    },
+    {
+      "id": "winggolem_fire",
+      "name": "Knocklem Ignis",
+      "index": 159,
+      "combiRank": 210,
+      "combiPriority": 21000
+    },
+    {
+      "id": "whiteshielddragon",
+      "name": "Silvegis",
+      "index": 160,
+      "combiRank": 560,
+      "combiPriority": 56000
+    },
+    {
+      "id": "bluethunderhorse",
+      "name": "Azurmane",
+      "index": 161,
+      "combiRank": 420,
+      "combiPriority": 42000
+    },
+    {
+      "id": "longcat",
+      "name": "Valentail",
+      "index": 162,
+      "combiRank": 1900,
+      "combiPriority": 190000
+    },
+    {
+      "id": "elecsnail",
+      "name": "Snock",
+      "index": 163,
+      "combiRank": 1780,
+      "combiPriority": 178000
+    },
+    {
+      "id": "elecsnail_ground",
+      "name": "Snock Lux",
+      "index": 163,
+      "combiRank": 1500,
+      "combiPriority": 150000
+    },
+    {
+      "id": "dandeliongirl",
+      "name": "Souffline",
+      "index": 164,
+      "combiRank": 2000,
+      "combiPriority": 200000
+    },
+    {
+      "id": "brownrabbit",
+      "name": "Lapiron",
+      "index": 165,
+      "combiRank": 1680,
+      "combiPriority": 168000
+    },
+    {
+      "id": "hoodghost",
+      "name": "Hoodle",
+      "index": 166,
+      "combiRank": 1770,
+      "combiPriority": 177000
+    },
+    {
+      "id": "eleclizard",
+      "name": "Slowatt",
+      "index": 167,
+      "combiRank": 1750,
+      "combiPriority": 175000
+    },
+    {
+      "id": "onighostgirl",
+      "name": "Bakemi",
+      "index": 168,
+      "combiRank": 1540,
+      "combiPriority": 154000
+    },
+    {
+      "id": "kingsunfish",
+      "name": "Solmora",
+      "index": 169,
+      "combiRank": 1370,
+      "combiPriority": 137000
+    },
+    {
+      "id": "kingsunfish_thunder",
+      "name": "Solmora Lux",
+      "index": 169,
+      "combiRank": 1000,
+      "combiPriority": 100000
+    },
+    {
+      "id": "sleeverabbit",
+      "name": "Lapure",
+      "index": 170,
+      "combiRank": 810,
+      "combiPriority": 81000
+    },
+    {
+      "id": "ghostdragon",
+      "name": "Eidrolon",
+      "index": 171,
+      "combiRank": 300,
+      "combiPriority": 30000
+    },
+    {
+      "id": "ghostdragon_fire",
+      "name": "Eidrolon Ignis",
+      "index": 171,
+      "combiRank": 140,
+      "combiPriority": 14000
+    },
+    {
+      "id": "thunderfluffybird",
+      "name": "Dynamoff",
+      "index": 172,
+      "combiRank": 1400,
+      "combiPriority": 140000
+    },
+    {
+      "id": "redflowerbird",
+      "name": "Tropicaw",
+      "index": 173,
+      "combiRank": 1350,
+      "combiPriority": 135000
+    },
+    {
+      "id": "foxexorcist",
+      "name": "Flaracle",
+      "index": 174,
+      "combiRank": 390,
+      "combiPriority": 39000
+    },
+    {
+      "id": "lotusdragon",
+      "name": "Ophydia",
+      "index": 175,
+      "combiRank": 230,
+      "combiPriority": 23000
+    },
+    {
+      "id": "clownrabbit",
+      "name": "Dupin",
+      "index": 176,
+      "combiRank": 520,
+      "combiPriority": 52000
+    },
+    {
+      "id": "thiefbird",
+      "name": "Roujay",
+      "index": 177,
+      "combiRank": 530,
+      "combiPriority": 53000
+    },
+    {
+      "id": "snakegirl",
+      "name": "Venusa",
+      "index": 178,
+      "combiRank": 970,
+      "combiPriority": 97000
+    },
+    {
+      "id": "mushroomlady",
+      "name": "Mycora",
+      "index": 179,
+      "combiRank": 760,
+      "combiPriority": 76000
+    },
+    {
+      "id": "lanternbutler",
+      "name": "Loomen",
+      "index": 180,
+      "combiRank": 890,
+      "combiPriority": 89000
+    },
+    {
+      "id": "moonchild",
+      "name": "Wistella",
+      "index": 181,
+      "combiRank": 1180,
+      "combiPriority": 118000
+    },
+    {
+      "id": "monochromequeen",
+      "name": "Solenne",
+      "index": 182,
+      "combiRank": 280,
+      "combiPriority": 28000
+    },
+    {
+      "id": "kabukiman",
+      "name": "Renjishi",
+      "index": 183,
+      "combiRank": 290,
+      "combiPriority": 29000
+    },
+    {
+      "id": "domearmordragon",
+      "name": "Aegidron",
+      "index": 184,
+      "combiRank": 30,
+      "combiPriority": 3000
+    },
+    {
+      "id": "elecpanda",
+      "name": "Grizzbolt",
+      "index": 185,
+      "combiRank": 1020,
+      "combiPriority": 102000
+    },
+    {
+      "id": "lilyqueen",
+      "name": "Lyleen",
+      "index": 186,
+      "combiRank": 240,
+      "combiPriority": 24000
+    },
+    {
+      "id": "lilyqueen_dark",
+      "name": "Lyleen Noct",
+      "index": 186,
+      "combiRank": 220,
+      "combiPriority": 22000
+    },
+    {
+      "id": "thunderdragonman",
+      "name": "Orserk",
+      "index": 187,
+      "combiRank": 120,
+      "combiPriority": 12000
+    },
+    {
+      "id": "horus",
+      "name": "Faleris",
+      "index": 188,
+      "combiRank": 500,
+      "combiPriority": 50000
+    },
+    {
+      "id": "horus_water",
+      "name": "Faleris Aqua",
+      "index": 188,
+      "combiRank": 450,
+      "combiPriority": 45000
+    },
+    {
+      "id": "blackgriffon",
+      "name": "Shadowbeak",
+      "index": 189,
+      "combiRank": 550,
+      "combiPriority": 55000
+    },
+    {
+      "id": "moonqueen",
+      "name": "Selyne",
+      "index": 190,
+      "combiRank": 360,
+      "combiPriority": 36000
+    },
+    {
+      "id": "snowtigerbeastman",
+      "name": "Bastigor",
+      "index": 191,
+      "combiRank": 50,
+      "combiPriority": 5000
+    },
+    {
+      "id": "blueskydragon",
+      "name": "Shaolong",
+      "index": 192,
+      "combiRank": 40,
+      "combiPriority": 4000
+    },
+    {
+      "id": "mothman",
+      "name": "Silvance",
+      "index": 193,
+      "combiRank": 80,
+      "combiPriority": 8000
+    },
+    {
+      "id": "flowerprince",
+      "name": "Dandilord",
+      "index": 194,
+      "combiRank": 60,
+      "combiPriority": 6000
+    },
+    {
+      "id": "nightlady",
+      "name": "Bellanoir",
+      "index": 195,
+      "combiRank": 620,
+      "combiPriority": 62000
+    },
+    {
+      "id": "nightlady_dark",
+      "name": "Bellanoir Libero",
+      "index": 195,
+      "combiRank": 130,
+      "combiPriority": 13000
+    },
+    {
+      "id": "darkmechadragon",
+      "name": "Xenolord",
+      "index": 196,
+      "combiRank": 400,
+      "combiPriority": 40000
+    },
+    {
+      "id": "legenddeer",
+      "name": "Hartalis",
+      "index": 197,
+      "combiRank": 90,
+      "combiPriority": 9000
+    },
+    {
+      "id": "saintcentaur",
+      "name": "Paladius",
+      "index": 198,
+      "combiRank": 180,
+      "combiPriority": 18000
+    },
+    {
+      "id": "blackcentaur",
+      "name": "Necromus",
+      "index": 199,
+      "combiRank": 190,
+      "combiPriority": 19000
+    },
+    {
+      "id": "icehorse",
+      "name": "Frostallion",
+      "index": 200,
+      "combiRank": 150,
+      "combiPriority": 15000
+    },
+    {
+      "id": "icehorse_dark",
+      "name": "Frostallion Noct",
+      "index": 200,
+      "combiRank": 110,
+      "combiPriority": 11000
+    },
+    {
+      "id": "poseidonorca",
+      "name": "Neptilius",
+      "index": 201,
+      "combiRank": 160,
+      "combiPriority": 16000
+    },
+    {
+      "id": "jetdragon",
+      "name": "Jetragon",
+      "index": 202,
+      "combiRank": 70,
+      "combiPriority": 7000
+    }
+  ],
+  "specialCombos": [
+    {
+      "a": "sakurasaurus",
+      "b": "blueplatypus",
+      "child": "sakurasaurus_water"
+    },
+    {
+      "a": "blueplatypus",
+      "b": "lavagirl",
+      "child": "blueplatypus_fire"
+    },
+    {
+      "a": "blueplatypus_fire",
+      "b": "blueplatypus_fire",
+      "child": "blueplatypus_fire"
+    },
+    {
+      "a": "flyingmanta",
+      "b": "kirin",
+      "child": "flyingmanta_thunder"
+    },
+    {
+      "a": "flyingmanta_thunder",
+      "b": "flyingmanta_thunder",
+      "child": "flyingmanta_thunder"
+    },
+    {
+      "a": "kendofrog",
+      "b": "ronin_dark",
+      "child": "kendofrog_dark"
+    },
+    {
+      "a": "kendofrog_dark",
+      "b": "kendofrog_dark",
+      "child": "kendofrog_dark"
+    },
+    {
+      "a": "hedgehog",
+      "b": "penguin",
+      "child": "hedgehog_ice"
+    },
+    {
+      "a": "hedgehog_ice",
+      "b": "hedgehog_ice",
+      "child": "hedgehog_ice"
+    },
+    {
+      "a": "bastet",
+      "b": "penguin",
+      "child": "bastet_ice"
+    },
+    {
+      "a": "penguin",
+      "b": "eleccat",
+      "child": "penguin_electric"
+    },
+    {
+      "a": "penguin_electric",
+      "b": "penguin_electric",
+      "child": "penguin_electric"
+    },
+    {
+      "a": "captainpenguin",
+      "b": "thunderdog",
+      "child": "captainpenguin_black"
+    },
+    {
+      "a": "captainpenguin_black",
+      "b": "captainpenguin_black",
+      "child": "captainpenguin_black"
+    },
+    {
+      "a": "kingalpaca",
+      "b": "icedeer",
+      "child": "kingalpaca_ice"
+    },
+    {
+      "a": "kingalpaca_ice",
+      "b": "kingalpaca_ice",
+      "child": "kingalpaca_ice"
+    },
+    {
+      "a": "monkey",
+      "b": "lavagirl",
+      "child": "monkey_fire"
+    },
+    {
+      "a": "monkey_fire",
+      "b": "monkey_fire",
+      "child": "monkey_fire"
+    },
+    {
+      "a": "lizardman",
+      "b": "lavagirl",
+      "child": "lizardman_fire"
+    },
+    {
+      "a": "sharkkid",
+      "b": "flamebambi",
+      "child": "sharkkid_fire"
+    },
+    {
+      "a": "bastet_ice",
+      "b": "bastet_ice",
+      "child": "bastet_ice"
+    },
+    {
+      "a": "kitsunebi",
+      "b": "icefox",
+      "child": "kitsunebi_ice"
+    },
+    {
+      "a": "kitsunebi_ice",
+      "b": "kitsunebi_ice",
+      "child": "kitsunebi_ice"
+    },
+    {
+      "a": "negativeoctopus",
+      "b": "pinkrabbit",
+      "child": "negativeoctopus_neutral"
+    },
+    {
+      "a": "negativeoctopus_neutral",
+      "b": "negativeoctopus_neutral",
+      "child": "negativeoctopus_neutral"
+    },
+    {
+      "a": "robinhood",
+      "b": "cutemole",
+      "child": "robinhood_ground"
+    },
+    {
+      "a": "deer",
+      "b": "windchimes",
+      "child": "deer_ground"
+    },
+    {
+      "a": "deer_ground",
+      "b": "deer_ground",
+      "child": "deer_ground"
+    },
+    {
+      "a": "goldenhorse",
+      "b": "deer_ground",
+      "child": "whitedeer"
+    },
+    {
+      "a": "lazycatfish",
+      "b": "deer_ground",
+      "child": "lazycatfish_gold"
+    },
+    {
+      "a": "berrygoat",
+      "b": "purplespider",
+      "child": "berrygoat_dark"
+    },
+    {
+      "a": "berrygoat_dark",
+      "b": "berrygoat_dark",
+      "child": "berrygoat_dark"
+    },
+    {
+      "a": "windchimes",
+      "b": "mopbaby",
+      "child": "windchimes_ice"
+    },
+    {
+      "a": "werewolf",
+      "b": "mopking",
+      "child": "werewolf_ice"
+    },
+    {
+      "a": "tentacleturtle",
+      "b": "drillgame",
+      "child": "tentacleturtle_ground"
+    },
+    {
+      "a": "tentacleturtle_ground",
+      "b": "tentacleturtle_ground",
+      "child": "tentacleturtle_ground"
+    },
+    {
+      "a": "elecsnail",
+      "b": "tentacleturtle_ground",
+      "child": "elecsnail_ground"
+    },
+    {
+      "a": "windchimes_ice",
+      "b": "windchimes_ice",
+      "child": "windchimes_ice"
+    },
+    {
+      "a": "sweetssheep",
+      "b": "smallarmadillo",
+      "child": "sweetssheep_ground"
+    },
+    {
+      "a": "sweetssheep_ground",
+      "b": "sweetssheep_ground",
+      "child": "sweetssheep_ground"
+    },
+    {
+      "a": "bluedragon",
+      "b": "snowpeafowl",
+      "child": "bluedragon_ice"
+    },
+    {
+      "a": "bluedragon_ice",
+      "b": "bluedragon_ice",
+      "child": "bluedragon_ice"
+    },
+    {
+      "a": "lazydragon",
+      "b": "eleccat",
+      "child": "lazydragon_electric"
+    },
+    {
+      "a": "pinkrabbit",
+      "b": "littlebriarrose",
+      "child": "pinkrabbit_grass"
+    },
+    {
+      "a": "pinkrabbit_grass",
+      "b": "pinkrabbit_grass",
+      "child": "pinkrabbit_grass"
+    },
+    {
+      "a": "octopusgirl",
+      "b": "longcat",
+      "child": "octopusgirl_neutral"
+    },
+    {
+      "a": "octopusgirl_neutral",
+      "b": "octopusgirl_neutral",
+      "child": "octopusgirl_neutral"
+    },
+    {
+      "a": "kirin",
+      "b": "snowpeafowl",
+      "child": "kirin_ice"
+    },
+    {
+      "a": "kirin_ice",
+      "b": "kirin_ice",
+      "child": "kirin_ice"
+    },
+    {
+      "a": "sharkkid_fire",
+      "b": "sharkkid_fire",
+      "child": "sharkkid_fire"
+    },
+    {
+      "a": "stuffedshark",
+      "b": "sharkkid_fire",
+      "child": "stuffedshark_fire"
+    },
+    {
+      "a": "swordcutlassfish",
+      "b": "sharkkid_fire",
+      "child": "swordcutlassfish_fire"
+    },
+    {
+      "a": "werewolf_ice",
+      "b": "werewolf_ice",
+      "child": "werewolf_ice"
+    },
+    {
+      "a": "weaseldragon",
+      "b": "flamebuffalo",
+      "child": "weaseldragon_fire"
+    },
+    {
+      "a": "fairydragon",
+      "b": "serpent",
+      "child": "fairydragon_water"
+    },
+    {
+      "a": "fairydragon_water",
+      "b": "fairydragon_water",
+      "child": "fairydragon_water"
+    },
+    {
+      "a": "birddragon",
+      "b": "icefox",
+      "child": "birddragon_ice"
+    },
+    {
+      "a": "birddragon_ice",
+      "b": "birddragon_ice",
+      "child": "birddragon_ice"
+    },
+    {
+      "a": "manticore",
+      "b": "catvampire",
+      "child": "manticore_dark"
+    },
+    {
+      "a": "iceseal",
+      "b": "serpent_ground",
+      "child": "iceseal_ground"
+    },
+    {
+      "a": "iceseal_ground",
+      "b": "iceseal_ground",
+      "child": "iceseal_ground"
+    },
+    {
+      "a": "lizardman_fire",
+      "b": "lizardman_fire",
+      "child": "lizardman_fire"
+    },
+    {
+      "a": "gorilla",
+      "b": "smallarmadillo",
+      "child": "gorilla_ground"
+    },
+    {
+      "a": "gorilla_ground",
+      "b": "gorilla_ground",
+      "child": "gorilla_ground"
+    },
+    {
+      "a": "serpent",
+      "b": "lazycatfish",
+      "child": "serpent_ground"
+    },
+    {
+      "a": "serpent_ground",
+      "b": "serpent_ground",
+      "child": "serpent_ground"
+    },
+    {
+      "a": "robinhood_ground",
+      "b": "robinhood_ground",
+      "child": "robinhood_ground"
+    },
+    {
+      "a": "catmage",
+      "b": "foxmage",
+      "child": "foxmage_dark",
+      "ga": "M",
+      "gb": "F"
+    },
+    {
+      "a": "catmage",
+      "b": "foxmage",
+      "child": "catmage_fire",
+      "ga": "F",
+      "gb": "M"
+    },
+    {
+      "a": "foxmage_dark",
+      "b": "foxmage_dark",
+      "child": "foxmage_dark"
+    },
+    {
+      "a": "firekirin",
+      "b": "catmage",
+      "child": "firekirin_dark"
+    },
+    {
+      "a": "catmage_fire",
+      "b": "catmage_fire",
+      "child": "catmage_fire"
+    },
+    {
+      "a": "icehorse",
+      "b": "hadesbird",
+      "child": "icehorse_dark"
+    },
+    {
+      "a": "hadesbird",
+      "b": "thunderbird",
+      "child": "hadesbird_electric"
+    },
+    {
+      "a": "hadesbird_electric",
+      "b": "hadesbird_electric",
+      "child": "hadesbird_electric"
+    },
+    {
+      "a": "scorpionman",
+      "b": "hadesbird_electric",
+      "child": "scorpionman_electric"
+    },
+    {
+      "a": "grassminotaur",
+      "b": "rockbeast_ice",
+      "child": "grassminotaur_ice"
+    },
+    {
+      "a": "grassminotaur_ice",
+      "b": "grassminotaur_ice",
+      "child": "grassminotaur_ice"
+    },
+    {
+      "a": "fengyundeeper",
+      "b": "bluethunderhorse",
+      "child": "fengyundeeper_electric"
+    },
+    {
+      "a": "fengyundeeper_electric",
+      "b": "fengyundeeper_electric",
+      "child": "fengyundeeper_electric"
+    },
+    {
+      "a": "flowerdinosaur",
+      "b": "thunderdog",
+      "child": "flowerdinosaur_electric"
+    },
+    {
+      "a": "flowerdinosaur_electric",
+      "b": "flowerdinosaur_electric",
+      "child": "flowerdinosaur_electric"
+    },
+    {
+      "a": "ronin",
+      "b": "candleghost",
+      "child": "ronin_dark"
+    },
+    {
+      "a": "flowerdoll",
+      "b": "ronin",
+      "child": "flowerdoll_fire"
+    },
+    {
+      "a": "ronin_dark",
+      "b": "ronin_dark",
+      "child": "ronin_dark"
+    },
+    {
+      "a": "blackpuppy",
+      "b": "icecrocodile",
+      "child": "blackpuppy_ice"
+    },
+    {
+      "a": "grassmammoth",
+      "b": "yeti",
+      "child": "grassmammoth_ice"
+    },
+    {
+      "a": "grassmammoth_ice",
+      "b": "grassmammoth_ice",
+      "child": "grassmammoth_ice"
+    },
+    {
+      "a": "stuffedshark_fire",
+      "b": "stuffedshark_fire",
+      "child": "stuffedshark_fire"
+    },
+    {
+      "a": "ghostrabbit",
+      "b": "flowerdoll",
+      "child": "ghostrabbit_grass"
+    },
+    {
+      "a": "flowerdoll_fire",
+      "b": "flowerdoll_fire",
+      "child": "flowerdoll_fire"
+    },
+    {
+      "a": "baphomet",
+      "b": "ghostbeast",
+      "child": "baphomet_dark"
+    },
+    {
+      "a": "baphomet_dark",
+      "b": "baphomet_dark",
+      "child": "baphomet_dark"
+    },
+    {
+      "a": "raijindaughter",
+      "b": "mysterymask",
+      "child": "raijindaughter_water"
+    },
+    {
+      "a": "raijindaughter_water",
+      "b": "raijindaughter_water",
+      "child": "raijindaughter_water"
+    },
+    {
+      "a": "firekirin_dark",
+      "b": "firekirin_dark",
+      "child": "firekirin_dark"
+    },
+    {
+      "a": "lazydragon_electric",
+      "b": "lazydragon_electric",
+      "child": "lazydragon_electric"
+    },
+    {
+      "a": "volcanicmonster",
+      "b": "icefox",
+      "child": "volcanicmonster_ice"
+    },
+    {
+      "a": "thunderdog",
+      "b": "icefox",
+      "child": "thunderdog_ice"
+    },
+    {
+      "a": "thunderbird",
+      "b": "snowpeafowl",
+      "child": "thunderbird_ice"
+    },
+    {
+      "a": "thunderbird_ice",
+      "b": "thunderbird_ice",
+      "child": "thunderbird_ice"
+    },
+    {
+      "a": "ghostanglerfish",
+      "b": "candleghost",
+      "child": "ghostanglerfish_fire"
+    },
+    {
+      "a": "ghostanglerfish_fire",
+      "b": "ghostanglerfish_fire",
+      "child": "ghostanglerfish_fire"
+    },
+    {
+      "a": "thunderdog_ice",
+      "b": "thunderdog_ice",
+      "child": "thunderdog_ice"
+    },
+    {
+      "a": "lilyqueen",
+      "b": "darkscorpion",
+      "child": "lilyqueen_dark"
+    },
+    {
+      "a": "darkscorpion",
+      "b": "winggolem",
+      "child": "darkscorpion_ground"
+    },
+    {
+      "a": "darkscorpion_ground",
+      "b": "darkscorpion_ground",
+      "child": "darkscorpion_ground"
+    },
+    {
+      "a": "cactusdoll",
+      "b": "blueberryfairy",
+      "child": "cactusdoll_dark"
+    },
+    {
+      "a": "cactusdoll_dark",
+      "b": "cactusdoll_dark",
+      "child": "cactusdoll_dark"
+    },
+    {
+      "a": "grasspanda",
+      "b": "elecpanda",
+      "child": "grasspanda_electric"
+    },
+    {
+      "a": "grasspanda_electric",
+      "b": "grasspanda_electric",
+      "child": "grasspanda_electric"
+    },
+    {
+      "a": "weaseldragon_fire",
+      "b": "weaseldragon_fire",
+      "child": "weaseldragon_fire"
+    },
+    {
+      "a": "icenarwhal",
+      "b": "weaseldragon_fire",
+      "child": "icenarwhal_fire"
+    },
+    {
+      "a": "winggolem",
+      "b": "redarmorbird",
+      "child": "winggolem_fire"
+    },
+    {
+      "a": "volcanodragon",
+      "b": "volcanicmonster_ice",
+      "child": "volcanodragon_ice"
+    },
+    {
+      "a": "volcanodragon_ice",
+      "b": "volcanodragon_ice",
+      "child": "volcanodragon_ice"
+    },
+    {
+      "a": "herculesbeetle",
+      "b": "drillgame",
+      "child": "herculesbeetle_ground"
+    },
+    {
+      "a": "sakurasaurus_water",
+      "b": "sakurasaurus_water",
+      "child": "sakurasaurus_water"
+    },
+    {
+      "a": "lazycatfish_gold",
+      "b": "lazycatfish_gold",
+      "child": "lazycatfish_gold"
+    },
+    {
+      "a": "amaterasuwolf",
+      "b": "badcatgirl",
+      "child": "amaterasuwolf_dark"
+    },
+    {
+      "a": "amaterasuwolf_dark",
+      "b": "amaterasuwolf_dark",
+      "child": "amaterasuwolf_dark"
+    },
+    {
+      "a": "whitedeer",
+      "b": "amaterasuwolf_dark",
+      "child": "whitedeer_dark"
+    },
+    {
+      "a": "umihebi",
+      "b": "manticore",
+      "child": "umihebi_fire"
+    },
+    {
+      "a": "manticore_dark",
+      "b": "manticore_dark",
+      "child": "manticore_dark"
+    },
+    {
+      "a": "herculesbeetle_ground",
+      "b": "herculesbeetle_ground",
+      "child": "herculesbeetle_ground"
+    },
+    {
+      "a": "whitemoth",
+      "b": "sleeverabbit",
+      "child": "whitemoth_neutral"
+    },
+    {
+      "a": "whitemoth_neutral",
+      "b": "whitemoth_neutral",
+      "child": "whitemoth_neutral"
+    },
+    {
+      "a": "suzaku",
+      "b": "umihebi",
+      "child": "suzaku_water"
+    },
+    {
+      "a": "horus",
+      "b": "umihebi",
+      "child": "horus_water"
+    },
+    {
+      "a": "umihebi_fire",
+      "b": "umihebi_fire",
+      "child": "umihebi_fire"
+    },
+    {
+      "a": "ghostdragon",
+      "b": "suzaku",
+      "child": "ghostdragon_fire"
+    },
+    {
+      "a": "suzaku_water",
+      "b": "suzaku_water",
+      "child": "suzaku_water"
+    },
+    {
+      "a": "whitetiger",
+      "b": "featherostrich",
+      "child": "whitetiger_ground"
+    },
+    {
+      "a": "skydragon",
+      "b": "leafprincess",
+      "child": "skydragon_grass"
+    },
+    {
+      "a": "skydragon_grass",
+      "b": "skydragon_grass",
+      "child": "skydragon_grass"
+    },
+    {
+      "a": "swordcutlassfish_fire",
+      "b": "swordcutlassfish_fire",
+      "child": "swordcutlassfish_fire"
+    },
+    {
+      "a": "volcanicmonster_ice",
+      "b": "volcanicmonster_ice",
+      "child": "volcanicmonster_ice"
+    },
+    {
+      "a": "nightbluehorse",
+      "b": "whitedeer",
+      "child": "nightbluehorse_neutral"
+    },
+    {
+      "a": "nightbluehorse_neutral",
+      "b": "nightbluehorse_neutral",
+      "child": "nightbluehorse_neutral"
+    },
+    {
+      "a": "rockbeast",
+      "b": "yeti",
+      "child": "rockbeast_ice"
+    },
+    {
+      "a": "rockbeast_ice",
+      "b": "rockbeast_ice",
+      "child": "rockbeast_ice"
+    },
+    {
+      "a": "whitetiger_ground",
+      "b": "whitetiger_ground",
+      "child": "whitetiger_ground"
+    },
+    {
+      "a": "grassgolem",
+      "b": "candleghost",
+      "child": "grassgolem_dark"
+    },
+    {
+      "a": "kingbahamut_dragon",
+      "b": "kingbahamut_dragon",
+      "child": "kingbahamut_dragon"
+    },
+    {
+      "a": "grassgolem_dark",
+      "b": "grassgolem_dark",
+      "child": "grassgolem_dark"
+    },
+    {
+      "a": "scorpionman_electric",
+      "b": "scorpionman_electric",
+      "child": "scorpionman_electric"
+    },
+    {
+      "a": "cubeturtle",
+      "b": "whitedeer",
+      "child": "cubeturtle_neutral"
+    },
+    {
+      "a": "cubeturtle_neutral",
+      "b": "cubeturtle_neutral",
+      "child": "cubeturtle_neutral"
+    },
+    {
+      "a": "mimicdog",
+      "b": "mimicdog",
+      "child": "mimicdog"
+    },
+    {
+      "a": "darkalien",
+      "b": "darkalien",
+      "child": "darkalien"
+    },
+    {
+      "a": "whitealiendragon",
+      "b": "whitealiendragon",
+      "child": "whitealiendragon"
+    },
+    {
+      "a": "ghostrabbit_grass",
+      "b": "ghostrabbit_grass",
+      "child": "ghostrabbit_grass"
+    },
+    {
+      "a": "blackpuppy_ice",
+      "b": "blackpuppy_ice",
+      "child": "blackpuppy_ice"
+    },
+    {
+      "a": "icenarwhal_fire",
+      "b": "icenarwhal_fire",
+      "child": "icenarwhal_fire"
+    },
+    {
+      "a": "whitedeer",
+      "b": "whitedeer",
+      "child": "whitedeer"
+    },
+    {
+      "a": "whitedeer_dark",
+      "b": "whitedeer_dark",
+      "child": "whitedeer_dark"
+    },
+    {
+      "a": "winggolem_fire",
+      "b": "winggolem_fire",
+      "child": "winggolem_fire"
+    },
+    {
+      "a": "elecsnail_ground",
+      "b": "elecsnail_ground",
+      "child": "elecsnail_ground"
+    },
+    {
+      "a": "kingsunfish",
+      "b": "eleclizard",
+      "child": "kingsunfish_thunder"
+    },
+    {
+      "a": "kingsunfish_thunder",
+      "b": "kingsunfish_thunder",
+      "child": "kingsunfish_thunder"
+    },
+    {
+      "a": "ghostdragon_fire",
+      "b": "ghostdragon_fire",
+      "child": "ghostdragon_fire"
+    },
+    {
+      "a": "elecpanda",
+      "b": "elecpanda",
+      "child": "elecpanda"
+    },
+    {
+      "a": "lilyqueen",
+      "b": "lilyqueen",
+      "child": "lilyqueen"
+    },
+    {
+      "a": "lilyqueen_dark",
+      "b": "lilyqueen_dark",
+      "child": "lilyqueen_dark"
+    },
+    {
+      "a": "thunderdragonman",
+      "b": "thunderdragonman",
+      "child": "thunderdragonman"
+    },
+    {
+      "a": "horus",
+      "b": "horus",
+      "child": "horus"
+    },
+    {
+      "a": "horus_water",
+      "b": "horus_water",
+      "child": "horus_water"
+    },
+    {
+      "a": "blackgriffon",
+      "b": "blackgriffon",
+      "child": "blackgriffon"
+    },
+    {
+      "a": "moonqueen",
+      "b": "moonqueen",
+      "child": "moonqueen"
+    },
+    {
+      "a": "snowtigerbeastman",
+      "b": "snowtigerbeastman",
+      "child": "snowtigerbeastman"
+    },
+    {
+      "a": "blueskydragon",
+      "b": "blueskydragon",
+      "child": "blueskydragon"
+    },
+    {
+      "a": "mothman",
+      "b": "mothman",
+      "child": "mothman"
+    },
+    {
+      "a": "flowerprince",
+      "b": "flowerprince",
+      "child": "flowerprince"
+    },
+    {
+      "a": "nightlady",
+      "b": "nightlady",
+      "child": "nightlady"
+    },
+    {
+      "a": "nightlady",
+      "b": "nightlady_dark",
+      "child": "nightlady"
+    },
+    {
+      "a": "nightlady_dark",
+      "b": "nightlady_dark",
+      "child": "nightlady_dark"
+    },
+    {
+      "a": "darkmechadragon",
+      "b": "darkmechadragon",
+      "child": "darkmechadragon"
+    },
+    {
+      "a": "legenddeer",
+      "b": "legenddeer",
+      "child": "legenddeer"
+    },
+    {
+      "a": "saintcentaur",
+      "b": "saintcentaur",
+      "child": "saintcentaur"
+    },
+    {
+      "a": "blackcentaur",
+      "b": "blackcentaur",
+      "child": "blackcentaur"
+    },
+    {
+      "a": "icehorse",
+      "b": "icehorse",
+      "child": "icehorse"
+    },
+    {
+      "a": "icehorse_dark",
+      "b": "icehorse_dark",
+      "child": "icehorse_dark"
+    },
+    {
+      "a": "poseidonorca",
+      "b": "poseidonorca",
+      "child": "poseidonorca"
+    },
+    {
+      "a": "jetdragon",
+      "b": "jetdragon",
+      "child": "jetdragon"
+    },
+    {
+      "a": "yakushimamonster001",
+      "b": "yakushimaboss001",
+      "child": "yakushimaboss001"
+    },
+    {
+      "a": "yakushimamonster001_blue",
+      "b": "yakushimaboss001",
+      "child": "yakushimaboss001"
+    },
+    {
+      "a": "yakushimamonster001_red",
+      "b": "yakushimaboss001",
+      "child": "yakushimaboss001"
+    },
+    {
+      "a": "yakushimamonster001_purple",
+      "b": "yakushimaboss001",
+      "child": "yakushimaboss001"
+    },
+    {
+      "a": "yakushimamonster001_pink",
+      "b": "yakushimaboss001",
+      "child": "yakushimaboss001"
+    },
+    {
+      "a": "yakushimamonster001_rainbow",
+      "b": "yakushimaboss001",
+      "child": "yakushimaboss001"
+    },
+    {
+      "a": "yakushimamonster002",
+      "b": "yakushimaboss001",
+      "child": "yakushimaboss001"
+    },
+    {
+      "a": "yakushimamonster003",
+      "b": "yakushimaboss001",
+      "child": "yakushimaboss001"
+    },
+    {
+      "a": "yakushimamonster003_purple",
+      "b": "yakushimaboss001",
+      "child": "yakushimaboss001"
+    },
+    {
+      "a": "yakushimaboss001",
+      "b": "yakushimaboss001",
+      "child": "yakushimaboss001"
+    },
+    {
+      "a": "yakushimaboss001",
+      "b": "yakushimaboss001_small",
+      "child": "yakushimaboss001"
+    },
+    {
+      "a": "yakushimamonster001",
+      "b": "yakushimaboss001_small",
+      "child": "yakushimaboss001_small"
+    },
+    {
+      "a": "yakushimamonster001_blue",
+      "b": "yakushimaboss001_small",
+      "child": "yakushimaboss001_small"
+    },
+    {
+      "a": "yakushimamonster001_red",
+      "b": "yakushimaboss001_small",
+      "child": "yakushimaboss001_small"
+    },
+    {
+      "a": "yakushimamonster001_purple",
+      "b": "yakushimaboss001_small",
+      "child": "yakushimaboss001_small"
+    },
+    {
+      "a": "yakushimamonster001_pink",
+      "b": "yakushimaboss001_small",
+      "child": "yakushimaboss001_small"
+    },
+    {
+      "a": "yakushimamonster001_rainbow",
+      "b": "yakushimaboss001_small",
+      "child": "yakushimaboss001_small"
+    },
+    {
+      "a": "yakushimamonster002",
+      "b": "yakushimaboss001_small",
+      "child": "yakushimaboss001_small"
+    },
+    {
+      "a": "yakushimamonster003",
+      "b": "yakushimaboss001_small",
+      "child": "yakushimaboss001_small"
+    },
+    {
+      "a": "yakushimamonster003_purple",
+      "b": "yakushimaboss001_small",
+      "child": "yakushimaboss001_small"
+    },
+    {
+      "a": "yakushimaboss001_small",
+      "b": "yakushimaboss001_small",
+      "child": "yakushimaboss001_small"
+    },
+    {
+      "a": "yakushimamonster001",
+      "b": "yakushimamonster001",
+      "child": "yakushimamonster001"
+    },
+    {
+      "a": "yakushimamonster001",
+      "b": "yakushimamonster001_blue",
+      "child": "yakushimamonster001_blue"
+    },
+    {
+      "a": "yakushimamonster001",
+      "b": "yakushimamonster001_red",
+      "child": "yakushimamonster001_red"
+    },
+    {
+      "a": "yakushimamonster001",
+      "b": "yakushimamonster001_purple",
+      "child": "yakushimamonster001_purple"
+    },
+    {
+      "a": "yakushimamonster001",
+      "b": "yakushimamonster001_pink",
+      "child": "yakushimamonster001_pink"
+    },
+    {
+      "a": "yakushimamonster001",
+      "b": "yakushimamonster001_rainbow",
+      "child": "yakushimamonster001_rainbow"
+    },
+    {
+      "a": "yakushimamonster001",
+      "b": "yakushimamonster002",
+      "child": "yakushimamonster002"
+    },
+    {
+      "a": "yakushimamonster001",
+      "b": "yakushimamonster003",
+      "child": "yakushimamonster001_rainbow"
+    },
+    {
+      "a": "yakushimamonster001",
+      "b": "yakushimamonster003_purple",
+      "child": "yakushimamonster001_rainbow"
+    },
+    {
+      "a": "yakushimamonster001_blue",
+      "b": "yakushimamonster001_blue",
+      "child": "yakushimamonster001_blue"
+    },
+    {
+      "a": "yakushimamonster001_blue",
+      "b": "yakushimamonster001_red",
+      "child": "yakushimamonster001_purple"
+    },
+    {
+      "a": "yakushimamonster001_blue",
+      "b": "yakushimamonster001_purple",
+      "child": "yakushimamonster001_purple"
+    },
+    {
+      "a": "yakushimamonster001_blue",
+      "b": "yakushimamonster001_pink",
+      "child": "yakushimamonster001_pink"
+    },
+    {
+      "a": "yakushimamonster001_blue",
+      "b": "yakushimamonster001_rainbow",
+      "child": "yakushimamonster001_rainbow"
+    },
+    {
+      "a": "yakushimamonster001_blue",
+      "b": "yakushimamonster002",
+      "child": "yakushimamonster002"
+    },
+    {
+      "a": "yakushimamonster001_blue",
+      "b": "yakushimamonster003",
+      "child": "yakushimamonster001_rainbow"
+    },
+    {
+      "a": "yakushimamonster001_blue",
+      "b": "yakushimamonster003_purple",
+      "child": "yakushimamonster001_rainbow"
+    },
+    {
+      "a": "yakushimamonster001_red",
+      "b": "yakushimamonster001_pink",
+      "child": "yakushimamonster001_pink"
+    },
+    {
+      "a": "yakushimamonster001_purple",
+      "b": "yakushimamonster001_pink",
+      "child": "yakushimamonster001_pink"
+    },
+    {
+      "a": "yakushimamonster001_pink",
+      "b": "yakushimamonster001_pink",
+      "child": "yakushimamonster001_pink"
+    },
+    {
+      "a": "yakushimamonster001_pink",
+      "b": "yakushimamonster001_rainbow",
+      "child": "yakushimamonster001_rainbow"
+    },
+    {
+      "a": "yakushimamonster001_pink",
+      "b": "yakushimamonster002",
+      "child": "yakushimamonster002"
+    },
+    {
+      "a": "yakushimamonster001_pink",
+      "b": "yakushimamonster003",
+      "child": "yakushimamonster001_rainbow"
+    },
+    {
+      "a": "yakushimamonster001_pink",
+      "b": "yakushimamonster003_purple",
+      "child": "yakushimamonster001_rainbow"
+    },
+    {
+      "a": "yakushimamonster001_red",
+      "b": "yakushimamonster001_purple",
+      "child": "yakushimamonster001_purple"
+    },
+    {
+      "a": "yakushimamonster001_purple",
+      "b": "yakushimamonster001_purple",
+      "child": "yakushimamonster001_purple"
+    },
+    {
+      "a": "yakushimamonster001_purple",
+      "b": "yakushimamonster001_rainbow",
+      "child": "yakushimamonster001_rainbow"
+    },
+    {
+      "a": "yakushimamonster001_purple",
+      "b": "yakushimamonster002",
+      "child": "yakushimamonster002"
+    },
+    {
+      "a": "yakushimamonster001_purple",
+      "b": "yakushimamonster003",
+      "child": "yakushimamonster003_purple"
+    },
+    {
+      "a": "yakushimamonster001_purple",
+      "b": "yakushimamonster003_purple",
+      "child": "yakushimamonster003_purple"
+    },
+    {
+      "a": "yakushimamonster001_red",
+      "b": "yakushimamonster001_rainbow",
+      "child": "yakushimamonster001_rainbow"
+    },
+    {
+      "a": "yakushimamonster001_red",
+      "b": "yakushimamonster003",
+      "child": "yakushimamonster001_rainbow"
+    },
+    {
+      "a": "yakushimamonster001_red",
+      "b": "yakushimamonster003_purple",
+      "child": "yakushimamonster001_rainbow"
+    },
+    {
+      "a": "yakushimamonster001_rainbow",
+      "b": "yakushimamonster001_rainbow",
+      "child": "yakushimamonster001_rainbow"
+    },
+    {
+      "a": "yakushimamonster001_rainbow",
+      "b": "yakushimamonster002",
+      "child": "yakushimamonster001_rainbow"
+    },
+    {
+      "a": "yakushimamonster001_rainbow",
+      "b": "yakushimamonster003",
+      "child": "yakushimamonster001_rainbow"
+    },
+    {
+      "a": "yakushimamonster001_rainbow",
+      "b": "yakushimamonster003_purple",
+      "child": "yakushimamonster001_rainbow"
+    },
+    {
+      "a": "yakushimamonster001_red",
+      "b": "yakushimamonster001_red",
+      "child": "yakushimamonster001_red"
+    },
+    {
+      "a": "yakushimamonster001_red",
+      "b": "yakushimamonster002",
+      "child": "yakushimamonster002"
+    },
+    {
+      "a": "yakushimamonster002",
+      "b": "yakushimamonster002",
+      "child": "yakushimamonster002"
+    },
+    {
+      "a": "yakushimamonster002",
+      "b": "yakushimamonster003",
+      "child": "yakushimamonster002"
+    },
+    {
+      "a": "yakushimamonster002",
+      "b": "yakushimamonster003_purple",
+      "child": "yakushimamonster002"
+    },
+    {
+      "a": "yakushimamonster003",
+      "b": "yakushimamonster003",
+      "child": "yakushimamonster003"
+    },
+    {
+      "a": "yakushimamonster003",
+      "b": "yakushimamonster003_purple",
+      "child": "yakushimamonster003_purple"
+    },
+    {
+      "a": "yakushimamonster003_purple",
+      "b": "yakushimamonster003_purple",
+      "child": "yakushimamonster003_purple"
+    }
+  ]
+}
